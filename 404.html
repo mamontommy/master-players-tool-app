@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Schede, tiri, mappe e cronache per le campagne di gioco di ruolo." />
+    <meta name="theme-color" content="#17201b" />
+    <link rel="icon" href="/master-players-tool-app/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/master-players-tool-app/apple-touch-icon-180x180.png" />
+    <title>Master and Players support tool</title>
+    <script>
+      // Applica tema, fondo e colore salvati prima del primo disegno, per evitare il lampo di colori sbagliati
+      // (gli stessi attributi di applyPreferencesToDocument; il resto lo applica l'app appena parte).
+      try {
+        var d = document.documentElement.dataset;
+        var p = JSON.parse(localStorage.getItem('mpt:preferences') || '{}') || {};
+        var t = p.theme || localStorage.getItem('mpt:theme');
+        if (t === 'light' || t === 'dark') d.theme = t;
+        if (p.ground === 'paper') d.ground = 'paper';
+        if (typeof p.accent === 'string' && /^[a-z][a-z0-9-]{0,23}$/.test(p.accent)) d.accent = p.accent;
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/master-players-tool-app/assets/index-DCwlyrIy.js"></script>
+    <link rel="stylesheet" crossorigin href="/master-players-tool-app/assets/index-CSRP2AG1.css">
+  <link rel="manifest" href="/master-players-tool-app/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
