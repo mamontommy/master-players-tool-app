@@ -1,0 +1,1 @@
+import{Ct as e,Kr as t,kr as n,yt as r}from"./index-e0ojWQAq.js";function i(){let{campaignId:i=``}=t(),a=n(),o=r(i),s=e(i),c=s.data?.find(e=>e.userId===a);return{campaignId:i,userId:a,campaign:o,members:s,me:c,myRole:c?.role??null}}export{i as t};

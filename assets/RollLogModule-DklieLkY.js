@@ -1,0 +1,1 @@
+import{I as e,W as t}from"./GridBoard-CJCLpYk6.js";import{Rt as n,yi as r}from"./index-e0ojWQAq.js";import{n as i}from"./DiceSection-BtX9BlI4.js";var a=r();function o({campaignId:r,role:o,settings:s}){return(0,a.jsx)(i,{campaignId:r,isGm:n(o),list:t(e.rollLog,s.list)})}export{o as RollLogModule};

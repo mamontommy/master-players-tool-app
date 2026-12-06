@@ -1,0 +1,1 @@
+var e={not_allowed:`notAllowed`,too_many_homebrew:`tooMany`,invalid_import:`invalid`},t=new Set([`23514`,`23502`,`22P02`,`22023`]);function n(n){if(typeof n!=`object`||!n)return`unknown`;let{code:r,message:i,name:a}=n;return(i?e[i]:void 0)||(r===`42501`?`notAllowed`:r&&t.has(r)?`invalid`:a===`TypeError`||i===`Failed to fetch`?`network`:`unknown`)}export{n as t};

@@ -1,0 +1,1 @@
+import{Ci as e,s as t,yi as n}from"./index-e0ojWQAq.js";var r=n();function i({hidden:n,onShow:i}){let{t:a}=e();return n<=0?null:(0,r.jsx)(`div`,{children:(0,r.jsx)(t,{type:`button`,variant:`secondary`,onClick:i,children:a(`lists.showAll`,{count:n})})})}export{i as t};

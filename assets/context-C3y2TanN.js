@@ -1,0 +1,1 @@
+import{Ri as e,wi as t}from"./index-e0ojWQAq.js";var n=e(t(),1),r=(0,n.createContext)(null);function i(e){let t=(0,n.use)(r);return t?.record.id===e?t:null}export{i as n,r as t};
