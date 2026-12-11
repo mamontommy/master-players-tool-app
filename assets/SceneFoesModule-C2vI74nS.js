@@ -1,0 +1,1 @@
+import{Ka as e,pn as t}from"./index-DMjg4EZp.js";import{t as n}from"./SceneFoesList-BNryQdsA.js";var r=e();function i({campaignId:e,role:i}){return(0,r.jsx)(n,{campaignId:e,directs:t(i)})}export{i as SceneFoesModule};

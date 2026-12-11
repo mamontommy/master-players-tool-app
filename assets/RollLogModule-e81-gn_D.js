@@ -1,0 +1,1 @@
+import{V as e,Y as t}from"./GridBoard-Bof_0kzu.js";import{n}from"./DiceSection-Boxmh67e.js";import{Ka as r}from"./index-DMjg4EZp.js";var i=r();function a({campaignId:r,role:a,settings:o}){return(0,i.jsx)(n,{campaignId:r,list:t(e.rollLog,o.list),canClear:a===`master`})}export{a as RollLogModule};

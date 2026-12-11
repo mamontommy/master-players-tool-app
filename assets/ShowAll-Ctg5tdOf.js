@@ -1,0 +1,1 @@
+import{Ka as e,b as t,eo as n}from"./index-DMjg4EZp.js";var r=e();function i({hidden:e,onShow:i}){let{t:a}=n();return e<=0?null:(0,r.jsx)(`div`,{children:(0,r.jsx)(t,{type:`button`,variant:`secondary`,onClick:i,children:a(`lists.showAll`,{count:e})})})}export{i as t};

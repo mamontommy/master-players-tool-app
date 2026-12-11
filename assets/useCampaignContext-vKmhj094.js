@@ -1,0 +1,1 @@
+import{$i as e,Zt as t,_a as n,qt as r}from"./index-DMjg4EZp.js";function i(){let{campaignId:i=``}=n(),a=e(),o=r(i),s=t(i),c=s.data?.find(e=>e.userId===a);return{campaignId:i,userId:a,campaign:o,members:s,me:c,myRole:c?.role??null}}export{i as t};

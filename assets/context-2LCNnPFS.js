@@ -1,0 +1,1 @@
+import{ho as e,to as t}from"./index-DMjg4EZp.js";var n=e(t(),1),r=(0,n.createContext)(null);function i(e){let t=(0,n.use)(r);return t?.record.id===e?t:null}export{i as n,r as t};

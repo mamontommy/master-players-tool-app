@@ -1,0 +1,1 @@
+function e(e,t){let n=Date.parse(e.updatedAt),r=Date.parse(t.updatedAt);return Number.isNaN(n)||Number.isNaN(r)?!0:n>=r}function t(e){return e.find(e=>e.onStage)?.mapId??null}function n(e,t){return t||!e.battle&&!e.dark}export{e as n,t as r,n as t};
