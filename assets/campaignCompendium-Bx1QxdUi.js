@@ -1,0 +1,1 @@
+import{ii as e,qa as t}from"./index-Dh_ErIcv.js";var n=t();function r(t,r){function i(){let i=e()?.[r]??t;return(0,n.jsx)(i,{})}return i}export{r as campaignCompendiumPage};

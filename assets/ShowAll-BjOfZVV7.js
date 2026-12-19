@@ -1,0 +1,1 @@
+import{Wt as e,no as t,qa as n}from"./index-Dh_ErIcv.js";var r=n();function i({hidden:n,onShow:i}){let{t:a}=t();return n<=0?null:(0,r.jsx)(`div`,{children:(0,r.jsx)(e,{type:`button`,variant:`secondary`,onClick:i,children:a(`lists.showAll`,{count:n})})})}export{i as t};

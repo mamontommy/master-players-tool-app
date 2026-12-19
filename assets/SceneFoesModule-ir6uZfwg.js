@@ -1,0 +1,1 @@
+import{Ti as e,qa as t}from"./index-Dh_ErIcv.js";import{t as n}from"./SceneFoesList-a08814kK.js";var r=t();function i({campaignId:t,role:i}){return(0,r.jsx)(n,{campaignId:t,directs:e(i)})}export{i as SceneFoesModule};

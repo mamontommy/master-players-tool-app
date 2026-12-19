@@ -1,0 +1,1 @@
+import{Jt as e,Qt as t,ea as n,pi as r,va as i}from"./index-Dh_ErIcv.js";function a(){let{campaignId:a=``}=i(),o=n(),s=e(a),c=t(a),l=r(),u=c.data?.find(e=>e.userId===o);return{campaignId:a,userId:o,campaign:s,members:c,me:u,myRole:u?.role??null,rules:l}}export{a as t};

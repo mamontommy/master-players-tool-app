@@ -1,0 +1,1 @@
+import{no as e,qa as t}from"./index-Dh_ErIcv.js";import{t as n}from"./MarkBar-4ZN3Dqls.js";import{t as r}from"./KnownNpcsList-C4sWSARE.js";var i=t();function a({campaignId:t,role:a}){let{t:o}=e(),s=e=>(0,i.jsx)(n,{campaignId:t,kind:`npc`,itemId:e.id,title:e.name||o(`known.unknown`)});return(0,i.jsx)(r,{campaignId:t,role:a,markSlot:s,gmMarkSlot:s})}export{a as KnownNpcsModule};

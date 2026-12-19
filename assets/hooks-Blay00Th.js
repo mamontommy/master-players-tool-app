@@ -1,0 +1,1 @@
+import{Ta as e,ja as t,yr as n}from"./index-Dh_ErIcv.js";import{o as r,r as i,t as a}from"./api-Cpx0xq59.js";function o(o){return t({queryKey:i.url(o??``),queryFn:()=>r(n(),o??``),enabled:!!(o&&e()),staleTime:(a-600)*1e3,gcTime:a*1e3,retry:!1})}export{o as t};

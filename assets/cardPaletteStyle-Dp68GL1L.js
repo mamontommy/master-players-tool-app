@@ -1,0 +1,1 @@
+import{s as e}from"./cardFrame-BPQhD3Lw.js";function t(t){let n=e(t);return{"--card-frame":n.frame,"--card-frame-deep":n.frameDeep,"--card-bar":n.bar,"--card-bar-deep":n.barDeep,"--card-text":n.text,"--card-foot":n.foot}}export{t};

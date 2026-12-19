@@ -1,0 +1,1 @@
+function e(e){return`rulesSystems.${e}`}export{e as t};
