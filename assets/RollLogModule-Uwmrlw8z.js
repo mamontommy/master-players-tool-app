@@ -1,0 +1,1 @@
+import{h as e,o as t}from"./Rolls.module-BBxNSo2O.js";import{n}from"./DiceSection-DGGoCNqZ.js";import{Xa as r}from"./index-NZlI1f1E.js";var i=r();function a({campaignId:r,role:a,settings:o}){return(0,i.jsx)(n,{campaignId:r,list:e(t.rollLog,o.list),canClear:a===`master`})}export{a as RollLogModule};

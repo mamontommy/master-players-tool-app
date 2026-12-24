@@ -1,0 +1,1 @@
+import{Xa as e,Yr as t,_a as n,si as r,xa as i}from"./index-NZlI1f1E.js";var a=e();function o(e,o){function s(){let{campaignId:e}=i();return(0,a.jsx)(n,{to:t(e),replace:!0})}function c(){let t=r()?.[o]??e??s;return(0,a.jsx)(t,{})}return c}export{o as campaignCompendiumPage};

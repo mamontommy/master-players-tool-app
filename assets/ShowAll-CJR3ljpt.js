@@ -1,0 +1,1 @@
+import{Wt as e,Xa as t,oo as n}from"./index-NZlI1f1E.js";var r=t();function i({hidden:t,onShow:i}){let{t:a}=n();return t<=0?null:(0,r.jsx)(`div`,{children:(0,r.jsx)(e,{type:`button`,variant:`secondary`,onClick:i,children:a(`lists.showAll`,{count:t})})})}export{i as t};

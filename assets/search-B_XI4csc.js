@@ -1,0 +1,2 @@
+import{n as e}from"./search-C9joIi0a.js";function t(t){let n=e(t.slice(0,80)).split(/\s+/).filter(e=>e!==``);return[...new Set(n)]}function n(n,r){let i=t(r);if(i.length===0)return!0;let a=e(n.filter(e=>e).join(`
+`));return i.every(e=>a.includes(e))}export{t as n,n as t};

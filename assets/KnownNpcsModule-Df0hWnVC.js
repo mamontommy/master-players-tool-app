@@ -1,0 +1,1 @@
+import{Xa as e,oo as t}from"./index-NZlI1f1E.js";import{t as n}from"./MarkBar-l9PpVgAC.js";import{t as r}from"./KnownNpcsList-CjYDm0l5.js";var i=e();function a({campaignId:e,role:a}){let{t:o}=t(),s=t=>(0,i.jsx)(n,{campaignId:e,kind:`npc`,itemId:t.id,title:t.name||o(`known.unknown`)});return(0,i.jsx)(r,{campaignId:e,role:a,markSlot:s,gmMarkSlot:s})}export{a as KnownNpcsModule};

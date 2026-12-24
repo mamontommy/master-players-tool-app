@@ -1,0 +1,1 @@
+import{To as e,so as t}from"./index-NZlI1f1E.js";var n=(0,e(t(),1).createContext)(!1);export{n as t};

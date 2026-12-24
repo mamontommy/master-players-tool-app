@@ -1,0 +1,1 @@
+function e(e){return e>=0?`+${e}`:`−${Math.abs(e)}`}export{e as t};

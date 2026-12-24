@@ -1,0 +1,1 @@
+import{$t as e,Yt as t,gi as n,ra as r,xa as i}from"./index-NZlI1f1E.js";function a(){let{campaignId:a=``}=i(),o=r(),s=t(a),c=e(a),l=n(),u=c.data?.find(e=>e.userId===o);return{campaignId:a,userId:o,campaign:s,members:c,me:u,myRole:u?.role??null,rules:l}}export{a as t};

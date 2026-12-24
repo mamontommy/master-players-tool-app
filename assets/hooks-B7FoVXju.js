@@ -1,0 +1,1 @@
+import{Oa as e,Pa as t,br as n}from"./index-NZlI1f1E.js";import{o as r,r as i,t as a}from"./api-D3yCVaZ1.js";function o(o){return t({queryKey:i.url(o??``),queryFn:()=>r(n(),o??``),enabled:!!(o&&e()),staleTime:(a-600)*1e3,gcTime:a*1e3,retry:!1})}export{o as t};
