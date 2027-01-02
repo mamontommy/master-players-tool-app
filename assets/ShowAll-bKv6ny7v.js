@@ -1,0 +1,1 @@
+import{Oo as e,Ro as t,Zt as n}from"./index-BD1hPVud.js";var r=e();function i({hidden:e,onShow:i}){let{t:a}=t();return e<=0?null:(0,r.jsx)(`div`,{children:(0,r.jsx)(n,{type:`button`,variant:`secondary`,onClick:i,children:a(`lists.showAll`,{count:e})})})}export{i as t};

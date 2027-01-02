@@ -1,0 +1,1 @@
+function t(t){return`rulesSystems.${t}`}export{t};

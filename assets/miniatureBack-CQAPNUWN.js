@@ -1,0 +1,1 @@
+function e(e){return{kind:`foe`,name:e.name,type:e.type,description:e.description,band:e.band}}function t(e){return{kind:`known`,name:e.name,type:e.type,description:e.description,note:e.note??``}}export{t as n,e as t};

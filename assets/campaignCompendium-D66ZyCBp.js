@@ -1,0 +1,1 @@
+import{$a as a,Ja as n,Oo as r,gi as e,ri as t}from"./index-BD1hPVud.js";var i=r();function o(r,o){function s(){let{campaignId:r}=a();return(0,i.jsx)(n,{to:t(r),replace:!0})}return function(){let a=e()?.[o]??r??s;return(0,i.jsx)(a,{})}}export{o as campaignCompendiumPage};

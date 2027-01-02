@@ -1,0 +1,1 @@
+import{Li as e,Oo as t,zi as n}from"./index-BD1hPVud.js";import{t as r}from"./DiceSection-BqnDvGwE.js";import{K as i}from"./knownBoard-DvinMwV0.js";var a=t();function o({campaignId:t,role:o,context:s}){return(0,a.jsx)(`div`,{className:i.stackBody,children:(0,a.jsx)(r,{campaignId:t,isGm:n(o),canPlay:e(o),ready:!0,withQuickBar:s.quickBarShown!==!0})})}export{o as DiceModule};

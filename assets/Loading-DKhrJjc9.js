@@ -1,0 +1,1 @@
+import{Oo as a,Ro as n}from"./index-BD1hPVud.js";var s="_loading_16rzd_2",d=a();function i(){let{t:a}=n();return(0,d.jsx)("p",{role:"status",className:s,"data-loading":"",children:(0,d.jsx)("span",{className:"visually-hidden",children:a("common.loading")})})}function e(){return(0,d.jsx)("div",{className:s,"data-loading":"","aria-hidden":"true"})}export{e as n,i as t};

@@ -1,0 +1,1 @@
+import{Li as n,zi as r}from"./index-BD1hPVud.js";function t(r){return n(r)}function i(t,i){return r(t)||i&&n(t)}function u(t,i,u,o="pc"){return"npc"===o?r(t):i?n(t):!u&&r(t)}export{i as n,u as r,t};

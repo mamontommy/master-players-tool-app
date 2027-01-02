@@ -1,0 +1,1 @@
+import{rs as e,zo as t}from"./index-BD1hPVud.js";var n=e(t(),1),r=new Set;function i(){for(let e of r)e();r.clear()}function a(e){let t=()=>(0,n.lazy)(async()=>{try{return{default:await e()}}catch(e){throw r.add(a),e}}),i=t();function a(){i=t()}return function(e){return(0,n.createElement)(i,e)}}export{i as n,a as t};

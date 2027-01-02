@@ -1,0 +1,1 @@
+import{rs as e,zo as t}from"./index-BD1hPVud.js";var n=e(t(),1),r=0;function i(){(0,n.useEffect)(()=>(r+=1,()=>{--r}),[])}function a(){return r>0}export{i as n,a as t};

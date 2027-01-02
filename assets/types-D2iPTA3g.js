@@ -1,0 +1,1 @@
+import{rs as e,zo as t}from"./index-BD1hPVud.js";import{f as n}from"./recipes-D0qOT5ML.js";var r=(0,e(t(),1).createContext)(!1);function i(e){let t=e.mealColumns?n({...e.mealColumns}):null;return{characterId:e.id,campaignId:e.campaignId,meal:t}}function a({onAction:e,actAsync:t},n){return t?t(n).catch(()=>!1):(e(n),Promise.resolve(!0))}export{i as n,r,a as t};

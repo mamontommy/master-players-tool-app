@@ -1,0 +1,1 @@
+import{Oo as s,Ro as e,zi as r}from"./index-BD1hPVud.js";import{t}from"./MasterSheetsList-CE91oLzi.js";import{K as a}from"./knownBoard-DvinMwV0.js";var o=s();function i({campaignId:s,role:i}){let{t:m}=e();return r(i)?(0,o.jsx)(t,{campaignId:s,directs:!0}):(0,o.jsx)("p",{className:a.muted,children:m("workspace.modules.masterSheets.description")})}export{i as MasterSheetsModule};

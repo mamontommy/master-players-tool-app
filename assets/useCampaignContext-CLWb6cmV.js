@@ -1,0 +1,1 @@
+import{$a as e,Di as t,ha as n,ka as r,nn as i,on as a}from"./index-BD1hPVud.js";function o(){let{campaignId:o=``}=e(),s=n(),c=i(o),l=a(o),u=t(),d=l.data?.find(e=>e.userId===s),f=d?.role??null;return{campaignId:o,userId:s,campaign:c,campaignName:r(`campaign ${o}`,c.data?.name)??``,members:l,me:d,myRole:f,rules:u}}export{o as t};
